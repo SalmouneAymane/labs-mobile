@@ -7,7 +7,7 @@ size: 16:9
 
 # Testing Lab
 
-### Student: ____________________  ·  Supervisor: ____________________
+### Student: Aymane Salmoune  ·  Supervisor: Fouad ES-SARAJ
 
 Laravel calculator · PHP · PHPUnit
 
