@@ -8,10 +8,9 @@ size: 16:9
 # lab-php
 ## Error Handling, Namespaces, and Traits
 
-**Student:** [Name]  
-**Supervisor:** [Name]  
-**Course / group:** [To be completed]
-
+**Student:** Aymane Salmoune
+**Supervisor:** Fouad ESSARAJ
+**Course / group:** DMB101
 ---
 
 # Presentation Plan

@@ -10,6 +10,7 @@ This repository contains learning labs authored as Marp Markdown presentations. 
 - [JavaScript Errors](./JavaScript-Errors/lab-javascript-errors.md)
 - [JavaScript Errors interactive practice](./JavaScript-Errors/prjt/README.md)
 - [Laravel](./Laravel/lab-laravel.md)
+- [Laravel calculator and unit tests](./test/README.md)
 - [Markdown](./markdown/lab-markdown.md)
 - [Marp](./Marp/lab-marp.md)
 - [Shared lab structure](./Planification-Labs/lab-planification-labs.md)

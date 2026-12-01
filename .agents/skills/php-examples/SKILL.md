@@ -20,6 +20,14 @@ Use it to create or adapt PHP exercises, examples of language concepts, Laravel 
 - Check whether the example can reuse existing classes or services. Do not invent models, dependencies, versions, or past issues.
 - If a detail is missing but a simple assumption allows progress, choose a self-contained example and clearly state what is simulated. Ask for clarification only if the choice would materially change the outcome.
 
+## Student and presentation details
+
+When creating or updating PHP lab presentation materials, use these details unless the user provides different ones:
+
+- **Student:** Aymane Salmoune
+- **Supervisor:** Fouad ESSARAJ
+- **Course / group:** DMB101
+
 ## Procedure
 
 1. Restate the expected deliverable and choose the requested path. Preserve existing files; do not replace them without checking their contents.
