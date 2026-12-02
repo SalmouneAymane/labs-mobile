@@ -1,4 +1,4 @@
-# Workshop 8: Stack Integration and Quality
+# Workshop 9: Stack Integration and Quality
 
 **Suggested issue title:** Integrate and verify the Blog des Lauréats stack
 

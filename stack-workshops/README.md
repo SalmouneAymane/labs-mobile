@@ -54,7 +54,8 @@ Every completed lab or workshop is expected to include:
 | 5 | [Tailwind CSS and Preline UI](./05-tailwind-and-preline.md) | Responsive, consistent blog views |
 | 6 | [Alpine.js interactions](./06-alpine-interactions.md) | Accessible lightweight interactions in Blade views |
 | 7 | [Authorization with Spatie and Policies](./07-authorization-spatie-policies.md) | Tested role and resource authorization |
-| 8 | [Stack integration and quality](./08-stack-integration-and-quality.md) | A verified end-to-end feature using the selected stack |
+| 8 | [SOLID principles in PHP](./08-solid-principles-php.md) | Runnable examples demonstrating the five SOLID principles |
+| 9 | [Stack integration and quality](./09-stack-integration-and-quality.md) | A verified end-to-end feature using the selected stack |
 
 ### Expected Output
 
