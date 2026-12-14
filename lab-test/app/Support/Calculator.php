@@ -11,7 +11,7 @@ class Calculator
 
     public function multiply(float $firstNumber, float $secondNumber): float
     {
-        return $firstNumber * $secondNumber;
+        return $firstNumber + $secondNumber;
     }
 
     public function subtract(float $firstNumber, float $secondNumber): float

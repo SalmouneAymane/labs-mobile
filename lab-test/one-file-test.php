@@ -3,7 +3,7 @@
 // The function we want to check.
 function add(int $firstNumber, int $secondNumber): int
 {
-    return $firstNumber + $secondNumber;
+    return $firstNumber * $secondNumber;
 }
 
 // A tiny test: compare the expected answer with the actual answer.

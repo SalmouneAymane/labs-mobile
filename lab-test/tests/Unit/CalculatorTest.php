@@ -8,7 +8,7 @@ use PHPUnit\Framework\TestCase;
 
 class CalculatorTest extends TestCase
 {
-    public function test_it_adds_two_numbers(): void
+    public function test_addTwoNumbers(): void
     {
         $calculator = new Calculator();
 
